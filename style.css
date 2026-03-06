@@ -1,0 +1,138 @@
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+h2 {
+    color: black;
+    font-size: 28px;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+img {
+    width: 150px;
+}
+
+.over-mij {
+    background-color: red;
+    padding: 20px;
+}
+
+.highlight {
+    color: black;
+    font-weight: bold;
+}
+
+label,
+input,
+textarea {
+    display: block;
+    margin-bottom: 10px;
+}
+
+ul:first-of-type {
+    list-style: none;
+    padding: 0;
+}
+
+ul:first-of-type li {
+    display: inline;
+    margin-right: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+article {
+    background-color: red;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+header {
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+nav {
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    background-color: darkred;
+    padding: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: red;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+input {
+    width: 400px;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid #aaa;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    background-color: #e5e5e5;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+
+textarea {
+    width: 400px;
+    height: 120px;
+    border: 3px solid red;
+    outline: none;
+}
+
+textarea:focus {
+    border: 3px solid green;
+}
+
+
+input[type="radio"],
+input[type="checkbox"] {
+    display: inline;
+    width: auto;
+    margin-right: 8px;
+}
